@@ -16,13 +16,13 @@ Use this skill when the task involves:
 
 ## Setup
 
-If this skill is installed as part of a workspace, install dependencies from the workspace root:
+Use the Node.js and pnpm versions declared in this skill's `package.json`.
+If dependencies are missing, install them from the skill directory or, if
+the skill is a workspace package, from the workspace root:
 
 ```bash
 pnpm install
 ```
-
-If you copy the skill somewhere else, install dependencies from the copied skill directory with `pnpm install` or `npm install`.
 
 Optional validation from the skill directory:
 
@@ -42,12 +42,6 @@ To select a caption language, pass its language code with `--lang`. For Russian,
 
 ```bash
 pnpm run transcript -- <video-id-or-url> --lang ru
-```
-
-You can also invoke the script directly:
-
-```bash
-node scripts/transcript.ts <video-id-or-url>
 ```
 
 Accepted inputs:
