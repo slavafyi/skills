@@ -38,6 +38,12 @@ From the skill directory, run:
 pnpm run transcript -- <video-id-or-url>
 ```
 
+To select a caption language, pass its language code with `--lang`. For Russian, use:
+
+```bash
+pnpm run transcript -- <video-id-or-url> --lang ru
+```
+
 You can also invoke the script directly:
 
 ```bash
@@ -62,7 +68,7 @@ The script prints timestamped transcript lines:
 ## Notes
 
 - Requires captions/transcripts to be available for the video
-- Prefers the video's manually provided default language and falls back to the
+- Without `--lang`, prefers the video's manually provided default language and falls back to the
   first available caption track when only auto-generated captions exist
 - Retries transient YouTube failures up to three times
 - Prints an error and exits non-zero when the transcript cannot be fetched
