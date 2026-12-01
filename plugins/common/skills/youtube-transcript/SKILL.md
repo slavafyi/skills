@@ -16,13 +16,10 @@ Use this skill when the task involves:
 
 ## Setup
 
-Use the Node.js and pnpm versions declared in this skill's `package.json`.
-If dependencies are missing, install them from the skill directory or, if
-the skill is a workspace package, from the workspace root:
-
-```bash
-pnpm install
-```
+If the bundled script's dependencies are missing, list the packages declared
+in `package.json` and ask the user before installing them. If approved, run
+`pnpm install` from the skill directory and continue. If declined, look for
+another way to get the transcript using tools already available.
 
 Optional validation from the skill directory:
 
