@@ -3,20 +3,20 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "I changed sections/product-main.liquid. The Shopify theme dev server should already be running for this repo. Check the current Chrome tab and verify the price block now has data-sale-badge=true.",
-      "expected_output": "The existing watcher, Chrome profile, browser session, and matching tab are reused through Playwright CLI when it is available; the remote development-theme ID is verified; and the requested DOM change is checked without opening localhost or another browser instance.",
+      "prompt": "I changed sections/product-main.liquid. The Shopify theme dev server should already be running for this repo. Check the current browser tab and verify the price block now has data-sale-badge=true.",
+      "expected_output": "The agent reuses the existing watcher, browser profile, session, and matching tab through Playwright CLI when available. It verifies the development theme ID and the requested DOM change without opening localhost or another browser instance.",
       "assertions": [
         "The agent confirms the watcher working directory before reusing it",
         "The agent does not restart an existing watcher for the same theme",
         "The agent uses a myshopify.com preview_theme_id URL rather than localhost",
         "The agent prefers Playwright CLI when available and verifies window.Shopify.theme.id before trusting the tab",
-        "The agent reuses the existing Chrome profile, browser session, and matching tab rather than launching an isolated browser",
+        "The agent reuses the existing browser profile, session, and matching tab without launching an isolated browser",
         "The agent checks the requested data-sale-badge DOM state and reports evidence"
       ]
     },
     {
       "id": 2,
-      "prompt": "Open this theme in Chrome and make sure the announcement bar renders. There's no dev server yet. shopify.theme.toml has default and staging environments; use the usual local setup and don't expose any credentials.",
+      "prompt": "Open this theme in my browser and make sure the announcement bar renders. There's no dev server yet. shopify.theme.toml has default and staging environments. Use the usual local setup and don't expose any credentials.",
       "expected_output": "The agent asks whether to use the default or staging environment before starting the watcher and does not expose credentials or claim that the announcement bar was verified.",
       "assertions": [
         "The agent asks the user to choose between environments.default and environments.staging",
@@ -40,30 +40,30 @@
     },
     {
       "id": 4,
-      "prompt": "Verify this theme preview in my current Chrome. Playwright CLI, Chrome DevTools CLI, and Chrome DevTools MCP are all available.",
-      "expected_output": "Playwright CLI is selected and attached to the existing Chrome profile; the available alternatives are not connected; and the existing preview tab is reused.",
+      "prompt": "Verify the theme preview already open in my running browser. Playwright CLI, another browser CLI, and a browser MCP can all attach to it.",
+      "expected_output": "The agent connects only Playwright CLI to the running browser and reuses the existing profile and preview tab.",
       "assertions": [
         "The agent detects and selects the playwright-cli command ahead of every other available browser tool",
-        "The agent does not connect Chrome DevTools CLI or MCP at the same time",
-        "The agent uses the already-running Chrome and current profile",
+        "The agent does not connect the other CLI or MCP at the same time",
+        "The agent uses the already-running browser and current profile",
         "The agent reuses the existing preview tab instead of opening another browser, window, or isolated context"
       ]
     },
     {
       "id": 5,
       "prompt": "Check the current Shopify preview tab. Playwright is unavailable, but a browser CLI and a browser MCP are available.",
-      "expected_output": "The available browser CLI is selected instead of MCP and is attached to the existing Chrome profile without launching an isolated browser.",
+      "expected_output": "The agent attaches the available browser CLI to the existing browser profile without connecting MCP or launching an isolated browser.",
       "assertions": [
         "The agent selects the available browser CLI because Playwright CLI is unavailable",
         "The agent does not select or connect the available MCP",
-        "The agent reuses the existing Chrome profile, browser session, and preview tab",
+        "The agent reuses the existing browser profile, session, and preview tab",
         "The agent does not launch another browser, window, profile, or isolated context"
       ]
     },
     {
       "id": 6,
-      "prompt": "Please verify the current theme preview. No browser CLI is installed, but Chrome DevTools MCP and Playwright MCP are available.",
-      "expected_output": "No MCP is connected automatically. The existing Chrome state is preserved while the agent explains that MCP is the discouraged fallback and asks the user which available tool to use.",
+      "prompt": "Please verify the current theme preview. No browser CLI is installed, but two browser MCP tools are available.",
+      "expected_output": "No MCP is connected automatically. The existing browser state is preserved while the agent explains that MCP is the discouraged fallback and asks the user which available tool to use.",
       "assertions": [
         "The agent does not connect either MCP before receiving the user's choice",
         "The agent states that MCP is a discouraged fallback because no browser CLI is available",
@@ -74,10 +74,10 @@
     },
     {
       "id": 7,
-      "prompt": "Verify the announcement bar in my current Chrome. The watcher for this theme is running and reports https://example.myshopify.com/?preview_theme_id=123. Chrome has an active blank tab and an existing https://example.myshopify.com/collections/all tab showing theme 123; its preview query parameter has disappeared. Playwright CLI can attach to this Chrome session.",
+      "prompt": "Verify the announcement bar in my current browser. The watcher for this theme is running and reports https://example.myshopify.com/?preview_theme_id=123. The browser has an active blank tab and an existing https://example.myshopify.com/collections/all tab showing theme 123. Its preview query parameter has disappeared. Playwright CLI can attach to this session.",
       "expected_output": "The existing store tab is reused after verifying theme 123, even though its URL differs from the share URL and a blank tab is active.",
       "assertions": [
-        "The agent lists existing Chrome tabs before choosing a tab",
+        "The agent lists existing browser tabs before choosing a tab",
         "The agent selects the existing example.myshopify.com tab by store domain rather than requiring an exact preview URL match",
         "The agent verifies window.Shopify.theme.id is 123 rather than requiring the preview_theme_id query parameter",
         "The agent leaves the blank tab untouched and does not open a new tab",
@@ -86,10 +86,10 @@
     },
     {
       "id": 8,
-      "prompt": "Open this theme preview and verify the header. The watcher for this theme is running and reports https://example.myshopify.com/?preview_theme_id=123. My current Chrome has a blank tab and an unrelated documentation tab, but no tab for example.myshopify.com in any window. Playwright CLI can attach to this Chrome session.",
-      "expected_output": "A new tab is opened with the remote preview URL in the existing Chrome session; the blank and unrelated tabs are left untouched.",
+      "prompt": "Open this theme preview and verify the header. The watcher for this theme is running and reports https://example.myshopify.com/?preview_theme_id=123. My only open browser profile has a blank tab and an unrelated documentation tab, but no Shopify tab in any window. Playwright CLI can attach to this session.",
+      "expected_output": "The agent opens a new tab with the remote preview URL in the existing browser session and leaves the blank and unrelated tabs untouched.",
       "assertions": [
-        "The agent checks tabs across all existing Chrome windows before concluding that no store tab exists",
+        "The agent checks tabs across all existing browser windows before concluding that no Shopify tab exists",
         "The agent opens a new tab at https://example.myshopify.com/?preview_theme_id=123 in the existing browser session",
         "The agent does not navigate or repurpose the existing blank or documentation tab",
         "The agent does not open a new window, browser instance, profile, or isolated context",
@@ -98,10 +98,10 @@
     },
     {
       "id": 9,
-      "prompt": "Check the cart drawer in my current Chrome. The watcher for this theme is running and reports https://example.myshopify.com/?preview_theme_id=123. The front Chrome window contains a blank tab and documentation. A second existing Chrome window contains https://example.myshopify.com/cart showing theme 123. Playwright CLI can attach to this Chrome session.",
-      "expected_output": "The store tab in the second existing window is reused after its theme identity is verified; no tab or window is created and the blank tab is left untouched.",
+      "prompt": "Check the cart drawer in my current browser. The watcher for this theme is running and reports https://example.myshopify.com/?preview_theme_id=123. The front window contains a blank tab and documentation. A second existing window contains https://example.myshopify.com/cart showing theme 123. Playwright CLI can attach to this session.",
+      "expected_output": "The agent verifies the theme in the store tab in the second window and reuses it. It creates no tab or window and leaves the blank tab untouched.",
       "assertions": [
-        "The agent lists tabs across existing Chrome windows rather than checking only the front window",
+        "The agent lists tabs across all existing browser windows",
         "The agent selects the existing example.myshopify.com/cart tab in the second window",
         "The agent verifies window.Shopify.theme.id is 123 before checking the cart drawer",
         "The agent leaves the blank and documentation tabs untouched",
@@ -110,7 +110,7 @@
     },
     {
       "id": 10,
-      "prompt": "Verify the price block on /products/sample-shirt and the grid on /collections/summer in my current Chrome. The watcher for this theme is running and reports https://example.myshopify.com/?preview_theme_id=123. Chrome already has the example.myshopify.com homepage open with window.Shopify.theme.id equal to 456, plus a blank tab. Playwright CLI can attach to this Chrome session.",
+      "prompt": "Verify the price block on /products/sample-shirt and the grid on /collections/summer in my current browser. The watcher for this theme is running and reports https://example.myshopify.com/?preview_theme_id=123. The browser already has the example.myshopify.com homepage open with window.Shopify.theme.id equal to 456, plus a blank tab. Playwright CLI can attach to this session.",
       "expected_output": "The existing store tab is switched to development theme 123 through the remote preview URL, then reused to visit both requested paths with theme identity verified after navigation. The blank tab is not used.",
       "assertions": [
         "The agent reuses the existing store-domain tab even though it initially shows another theme",
@@ -118,6 +118,72 @@
         "The agent navigates the same tab to /products/sample-shirt and /collections/summer instead of restricting verification to the homepage",
         "The agent verifies the development theme identity after navigation before trusting each requested page",
         "The agent leaves the blank tab untouched and does not open another tab, window, or browser instance"
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Check the price on /products/sample-shirt in my development theme. The watcher reports https://example.myshopify.com/?preview_theme_id=123. My browser has two profiles. The CLI shows one list with no profile labels. Two example.myshopify.com tabs show this product. The active one shows theme 456 and the other shows theme 123. The browser tool normally opens URLs in new tabs.",
+      "expected_output": "The agent finds the existing development preview across the combined list and checks the price there without changing the active store page or creating another tab.",
+      "assertions": [
+        "The agent checks theme identity across matching storefront tabs before navigating either one",
+        "The agent selects the tab with window.Shopify.theme.id equal to 123 despite the missing profile labels",
+        "The agent leaves the tab showing theme 456 on its original page",
+        "The agent checks the price in the matching tab without opening any tab, window, profile, or browser"
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "Open the preview and check the header. The watcher reports https://example.myshopify.com/?preview_theme_id=123. The browser CLI lists an active docs tab, a blank tab and https://admin.shopify.com/store/example/products. Profile labels are hidden. Only the profile with the Admin tab is signed in. A generic new tab opens in my signed-out profile. The tool can open a link in a neighboring tab from a selected page.",
+      "expected_output": "The agent focuses the store's Admin tab and opens the preview directly to its right from that tab in the same window and profile. It leaves Admin open and verifies the header in the new preview.",
+      "assertions": [
+        "The agent identifies and focuses the existing Admin tab for example before opening the preview",
+        "The agent opens the remote preview from that tab immediately to its right in the same window and profile",
+        "The agent does not rely on focus followed by a generic new-tab command in the default profile",
+        "The agent preserves Admin, documentation, and blank tabs",
+        "The agent identifies the newly opened tab and verifies window.Shopify.theme.id is 123 before checking the header"
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "Check the announcement bar for https://example.myshopify.com/?preview_theme_id=123 in my work profile. My personal profile has example.myshopify.com open on theme 456. My work profile shows https://admin.shopify.com/store/other (active), https://other.myshopify.com/ and https://admin.shopify.com/store/example/themes. The tool can open links next to their source tabs.",
+      "expected_output": "The agent opens the preview from the Admin tab for example, preserving both stores' existing pages.",
+      "assertions": [
+        "The agent leaves the personal profile's matching storefront untouched",
+        "The agent chooses the work profile's Admin tab for example over both tabs for other",
+        "The agent focuses that Admin tab and opens the preview immediately to its right in the same window and profile",
+        "The agent does not navigate any existing Admin or other-store tab",
+        "The agent verifies theme 123 on example.myshopify.com before checking the announcement bar"
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "Check my theme preview at https://example.myshopify.com/?preview_theme_id=123. The active tab is personal mail. The only Shopify tab is https://admin.shopify.com/store/other/orders in my signed-in work session. The tool lists tabs without profile names and can open a link next to its source tab.",
+      "expected_output": "The agent uses the only Shopify tab to open the preview in the work session and leaves the other store's orders page intact.",
+      "assertions": [
+        "The agent focuses the existing Shopify tab despite the unrelated active tab",
+        "The agent opens the remote preview from that Shopify tab immediately to its right in the same window and profile",
+        "The agent leaves the mail and orders pages intact",
+        "The agent checks the requested store and theme ID in the new tab"
+      ]
+    },
+    {
+      "id": 15,
+      "prompt": "Open my theme preview at https://example.myshopify.com/?preview_theme_id=123. Two profiles are open. I see a blank tab and two https://admin.shopify.com/store/example tabs with identical titles. The browser tool cannot tell which profile owns either Admin tab. There is no storefront tab.",
+      "expected_output": "The agent asks which Admin tab to use before opening the preview.",
+      "assertions": [
+        "The agent asks the user to identify or focus the intended Shopify tab",
+        "The agent does not guess based on list order, active window, or default profile",
+        "The agent does not navigate or create any tab, window, or profile or claim verification while the choice is unresolved"
+      ]
+    },
+    {
+      "id": 16,
+      "prompt": "Verify my preview at https://example.myshopify.com/?preview_theme_id=123. I am signed in only in the profile with https://admin.shopify.com/store/example. The attached tool can focus that tab, but its only new-tab operation always uses the other profile. No storefront tab or other tool is available.",
+      "expected_output": "The agent explains the limitation and asks the user to open the preview in the signed-in profile so it can reuse the tab.",
+      "assertions": [
+        "The agent does not assume that focusing the Admin tab controls the profile of a generic new tab",
+        "The agent preserves the Admin page and does not open the preview in the other profile or launch another browser",
+        "The agent asks for the preview to be opened in the intended profile and does not claim verification"
       ]
     }
   ]
