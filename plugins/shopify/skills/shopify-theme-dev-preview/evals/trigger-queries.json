@@ -1,14 +1,14 @@
 [
   {
-    "query": "start shopify theme dev for this theme and open the preview in chrome",
+    "query": "start shopify theme dev for this theme and open the preview in my running browser",
     "should_trigger": true
   },
   {
-    "query": "I updated product-card.liquid; reload the current storefront tab and check the new badge",
+    "query": "I updated product-card.liquid. Reload the current storefront tab and check the new badge",
     "should_trigger": true
   },
   {
-    "query": "is the chrome tab showing my development theme or the live one?",
+    "query": "is the current Shopify tab showing my development theme or the live one?",
     "should_trigger": true
   },
   {
@@ -24,12 +24,20 @@
     "should_trigger": true
   },
   {
-    "query": "shopify.theme.toml has qa and production; run the qa theme locally and inspect its header",
+    "query": "shopify.theme.toml has qa and production. Run the qa theme locally and inspect its header",
     "should_trigger": true
   },
   {
-    "query": "the localhost theme preview is flaky again—use the store preview and confirm my CSS fix",
+    "query": "the localhost theme preview is flaky again, use the store preview and confirm my CSS fix",
     "should_trigger": true
+  },
+  {
+    "query": "I have two browser profiles open. Check the local theme preview in the one with Shopify Admin.",
+    "should_trigger": true
+  },
+  {
+    "query": "open the orders page in my signed-in Shopify Admin tab",
+    "should_trigger": false
   },
   {
     "query": "push this Shopify theme to the store but don't publish it",
