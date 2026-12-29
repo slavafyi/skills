@@ -1,7 +1,7 @@
 {
   "name": "shopify",
-  "version": "0.1.7",
-  "description": "Shopify development workflow skills",
+  "version": "0.1.8",
+  "description": "Shopify development workflows",
   "skills": "./skills/",
   "author": {
     "name": "Slava M.",

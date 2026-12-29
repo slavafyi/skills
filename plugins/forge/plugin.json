@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forge",
-  "version": "0.4.3",
-  "description": "Task understanding and readiness skills for coding agents",
+  "version": "0.4.4",
+  "description": "Task scoping and research",
   "author": {
     "name": "Slava M.",
     "email": "hi@slava.fyi"
@@ -13,13 +13,14 @@
       "interface": {
         "displayName": "Forge",
         "shortDescription": "Task scoping and research",
-        "longDescription": "Define the scope and acceptance criteria for a coding task before implementation. For external tickets, Forge checks the available discussions, documentation, and code to identify open questions.",
+        "longDescription": "Research tickets, clarify requirements, and define acceptance criteria before implementation.",
         "developerName": "Slava M.",
         "category": "Developer Tools",
         "capabilities": [
-          "Clarify task scope",
-          "Research external tickets",
-          "Identify acceptance criteria and open questions"
+          "Research tickets",
+          "Clarify requirements",
+          "Define acceptance criteria",
+          "Identify open questions"
         ],
         "composerIcon": "./assets/icon.svg",
         "logo": "./assets/icon.svg"

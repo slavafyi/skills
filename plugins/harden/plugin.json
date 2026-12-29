@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "harden",
-  "version": "0.1.3",
-  "description": "Focused root-cause debugging, review, ADR, and retrospective skills",
+  "version": "0.1.4",
+  "description": "Code quality and maintenance",
   "author": {
     "name": "Slava M.",
     "email": "hi@slava.fyi"
@@ -13,14 +13,14 @@
       "interface": {
         "displayName": "Harden",
         "shortDescription": "Code quality and maintenance",
-        "longDescription": "Trace bugs to their root cause, test fixes, and review changes for regressions. Record architectural decisions and turn recurring lessons into project guidance.",
+        "longDescription": "Fix bugs, review code, document architecture decisions, and capture lessons from retrospectives.",
         "developerName": "Slava M.",
         "category": "Developer Tools",
         "capabilities": [
-          "Diagnose and fix bugs",
-          "Review code changes",
-          "Write architecture decision records",
-          "Capture lessons from retrospectives"
+          "Fix bugs",
+          "Review code",
+          "Record architecture decisions",
+          "Capture project lessons"
         ],
         "composerIcon": "./assets/icon.svg",
         "logo": "./assets/icon.svg"

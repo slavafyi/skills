@@ -1,7 +1,7 @@
 {
   "name": "forge",
-  "version": "0.4.3",
-  "description": "Task understanding and readiness skills for coding agents",
+  "version": "0.4.4",
+  "description": "Task scoping and research",
   "skills": "./skills/",
   "author": {
     "name": "Slava M.",

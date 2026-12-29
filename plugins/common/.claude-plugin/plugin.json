@@ -1,7 +1,7 @@
 {
   "name": "common",
-  "version": "0.5.3",
-  "description": "Common utility skills",
+  "version": "0.5.4",
+  "description": "Utilities for coding agents",
   "skills": "./skills/",
   "author": {
     "name": "Slava M.",
