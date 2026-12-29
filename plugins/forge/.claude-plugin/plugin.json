@@ -1,6 +1,6 @@
 {
   "name": "forge",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Task understanding and readiness skills for coding agents",
   "skills": "./skills/",
   "author": {

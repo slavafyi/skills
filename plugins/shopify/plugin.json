@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "shopify",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Shopify development workflow skills",
   "author": {
     "name": "Slava M.",
@@ -12,8 +12,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Shopify",
-        "shortDescription": "Preview Shopify themes",
-        "longDescription": "Start or reuse a Shopify CLI theme preview and check storefront changes in the browser profile you use for Shopify. The skill opens the remote preview without publishing the theme.",
+        "shortDescription": "Shopify development workflows",
+        "longDescription": "A collection of skills for Shopify developers. Currently supports starting or reusing Shopify CLI theme previews and verifying storefront changes in your browser without publishing the theme.",
         "developerName": "Slava M.",
         "category": "Developer Tools",
         "capabilities": [
