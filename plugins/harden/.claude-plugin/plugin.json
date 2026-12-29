@@ -1,10 +1,10 @@
 {
   "name": "harden",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Code quality and maintenance",
   "skills": "./skills/",
   "author": {
-    "name": "Slava M.",
+    "name": "Viacheslav Maksimov",
     "email": "hi@slava.fyi"
   }
 }
