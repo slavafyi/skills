@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forge",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Task understanding and readiness skills for coding agents",
   "author": {
     "name": "Slava M.",
@@ -11,7 +11,18 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Forge"
+        "displayName": "Forge",
+        "shortDescription": "Clarify tasks and tickets",
+        "longDescription": "Define the scope and acceptance criteria for a coding task before implementation. For external tickets, Forge checks the available discussions, documentation, and code to identify open questions.",
+        "developerName": "Slava M.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Clarify task scope",
+          "Research external tickets",
+          "Identify acceptance criteria and open questions"
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
       }
     }
   }
