@@ -1,6 +1,6 @@
 {
   "name": "shopify",
-  "version": "0.1.8",
+  "version": "0.1.6",
   "description": "Shopify development workflows",
   "skills": "./skills/",
   "author": {

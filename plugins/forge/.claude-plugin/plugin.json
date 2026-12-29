@@ -1,6 +1,6 @@
 {
   "name": "forge",
-  "version": "0.4.4",
+  "version": "0.4.2",
   "description": "Task scoping and research",
   "skills": "./skills/",
   "author": {

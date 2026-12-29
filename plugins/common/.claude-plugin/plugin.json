@@ -1,6 +1,6 @@
 {
   "name": "common",
-  "version": "0.5.4",
+  "version": "0.5.2",
   "description": "Utilities for coding agents",
   "skills": "./skills/",
   "author": {

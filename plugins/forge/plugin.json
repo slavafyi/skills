@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forge",
-  "version": "0.4.4",
+  "version": "0.4.2",
   "description": "Task scoping and research",
   "author": {
     "name": "Slava M.",
