@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "common",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Common utility skills",
   "author": {
     "name": "Slava M.",
@@ -11,7 +11,18 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Common"
+        "displayName": "Common",
+        "shortDescription": "Browse, write, and open PRs",
+        "longDescription": "Inspect pages in your running Helium browser or draft text in your own voice. With Rōnin configured, you can sign commits and open pull requests from a separate GitHub account.",
+        "developerName": "Slava M.",
+        "category": "Productivity",
+        "capabilities": [
+          "Inspect pages in Helium",
+          "Draft text in your voice",
+          "Sign commits and open pull requests as Rōnin"
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
       }
     }
   }
