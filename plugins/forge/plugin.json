@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "forge",
+  "version": "0.4.1",
+  "description": "Task understanding and readiness skills for coding agents",
+  "author": {
+    "name": "Slava M.",
+    "email": "hi@slava.fyi"
+  },
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Forge"
+      }
+    }
+  }
+}
