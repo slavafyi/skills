@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "harden",
+  "version": "0.1.1",
+  "description": "Focused root-cause debugging, review, ADR, and retrospective skills",
+  "author": {
+    "name": "Slava M.",
+    "email": "hi@slava.fyi"
+  },
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Harden"
+      }
+    }
+  }
+}
