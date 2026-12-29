@@ -1,10 +1,10 @@
 {
   "name": "forge",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Task scoping and research",
   "skills": "./skills/",
   "author": {
-    "name": "Slava M.",
-    "email": "hi@slava.fyi"
+    "name": "Viacheslav Maksimov",
+    "url": "https://github.com/slavafyi"
   }
 }

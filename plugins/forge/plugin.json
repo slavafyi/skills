@@ -1,11 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forge",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Task scoping and research",
   "author": {
-    "name": "Slava M.",
-    "email": "hi@slava.fyi"
+    "name": "Viacheslav Maksimov",
+    "url": "https://github.com/slavafyi"
   },
   "license": "MIT",
   "extensions": {
@@ -14,7 +14,7 @@
         "displayName": "Forge",
         "shortDescription": "Task scoping and research",
         "longDescription": "Research tickets, clarify requirements, and define acceptance criteria before implementation.",
-        "developerName": "Slava M.",
+        "developerName": "Viacheslav Maksimov",
         "category": "Developer Tools",
         "capabilities": [
           "Research tickets",

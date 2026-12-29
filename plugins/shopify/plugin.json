@@ -1,11 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "shopify",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Shopify development workflows",
   "author": {
-    "name": "Slava M.",
-    "email": "hi@slava.fyi"
+    "name": "Viacheslav Maksimov",
+    "url": "https://github.com/slavafyi"
   },
   "license": "MIT",
   "extensions": {
@@ -14,7 +14,7 @@
         "displayName": "Shopify",
         "shortDescription": "Shopify development workflows",
         "longDescription": "Preview Shopify theme changes in your browser without publishing the theme.",
-        "developerName": "Slava M.",
+        "developerName": "Viacheslav Maksimov",
         "category": "Developer Tools",
         "capabilities": [
           "Preview themes",

@@ -1,11 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "common",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Utilities for coding agents",
   "author": {
-    "name": "Slava M.",
-    "email": "hi@slava.fyi"
+    "name": "Viacheslav Maksimov",
+    "url": "https://github.com/slavafyi"
   },
   "license": "MIT",
   "extensions": {
@@ -14,7 +14,7 @@
         "displayName": "Common",
         "shortDescription": "Utilities for coding agents",
         "longDescription": "Inspect pages in Helium, draft text in your voice, and work with a separate GitHub identity.",
-        "developerName": "Slava M.",
+        "developerName": "Viacheslav Maksimov",
         "category": "Productivity",
         "capabilities": [
           "Inspect pages in Helium",
