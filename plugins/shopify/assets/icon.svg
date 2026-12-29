@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Shopify</title>
+  <rect width="96" height="96" rx="22" fill="#00634F"/>
+  <path d="M24 43V74H72V43" fill="none" stroke="#F3FFF7" stroke-width="8" stroke-linejoin="round"/>
+  <path fill="#B4F88D" d="M39 56H57V74H39Z"/>
+  <path fill="#F3FFF7" d="M24 20H72L80 40A8 8 0 0 1 64 40A8 8 0 0 1 48 40
+    A8 8 0 0 1 32 40A8 8 0 0 1 16 40Z"/>
+  <path fill="#B4F88D" d="M36 20H48V40A8 8 0 0 1 32 40ZM60 20H72L80 40A8 8 0 0 1 64 40Z"/>
+</svg>
