@@ -14,8 +14,21 @@ When editing a plugin:
 - make frontmatter `name` match the skill directory exactly;
 - do not add secrets, credentials, personal tokens, or machine-specific paths.
 
-## Versioning rule
+## Plugin metadata
 
-When a plugin package changes, bump that plugin's version in every manifest that
-declares it. Keep all manifests for the same plugin in sync, including skill and
-documentation-only changes.
+Keep `description` in both manifests identical to OpenAI's `shortDescription`.
+Change these summaries only when the plugin's purpose changes.
+
+When adding, removing, or changing a skill, review `longDescription` and
+`capabilities` in `extensions["com.openai"].interface`. Update them to reflect
+any changes to what the plugin does.
+
+## Versioning
+
+Bump each changed plugin once per PR. Calculate the version from the PR's base
+branch and keep it in sync across all manifests.
+
+- When adding or removing skills, bump the minor version and reset the patch
+  version to zero.
+- Otherwise, bump the patch version for fixes, refinements, and changes to
+  metadata or documentation.

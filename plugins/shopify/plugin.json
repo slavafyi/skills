@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "shopify",
-  "version": "0.1.5",
-  "description": "Shopify development workflow skills",
+  "version": "0.1.6",
+  "description": "Shopify development workflows",
   "author": {
     "name": "Slava M.",
     "email": "hi@slava.fyi"
@@ -11,7 +11,17 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Shopify"
+        "displayName": "Shopify",
+        "shortDescription": "Shopify development workflows",
+        "longDescription": "Preview Shopify theme changes in your browser without publishing the theme.",
+        "developerName": "Slava M.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Preview themes",
+          "Verify storefront changes"
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
       }
     }
   }

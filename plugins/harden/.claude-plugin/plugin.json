@@ -1,7 +1,7 @@
 {
   "name": "harden",
-  "version": "0.1.1",
-  "description": "Focused root-cause debugging, review, ADR, and retrospective skills",
+  "version": "0.1.2",
+  "description": "Code quality and maintenance",
   "skills": "./skills/",
   "author": {
     "name": "Slava M.",

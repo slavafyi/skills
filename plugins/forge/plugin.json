@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forge",
-  "version": "0.4.1",
-  "description": "Task understanding and readiness skills for coding agents",
+  "version": "0.4.2",
+  "description": "Task scoping and research",
   "author": {
     "name": "Slava M.",
     "email": "hi@slava.fyi"
@@ -11,7 +11,19 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Forge"
+        "displayName": "Forge",
+        "shortDescription": "Task scoping and research",
+        "longDescription": "Research tickets, clarify requirements, and define acceptance criteria before implementation.",
+        "developerName": "Slava M.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Research tickets",
+          "Clarify requirements",
+          "Define acceptance criteria",
+          "Identify open questions"
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
       }
     }
   }

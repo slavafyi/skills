@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Common</title>
+  <rect width="96" height="96" rx="22" fill="#4936B8"/>
+  <g fill="#FAF8FF">
+    <rect x="19" y="19" width="24" height="24" rx="6"/>
+    <rect x="53" y="19" width="24" height="24" rx="6"/>
+    <rect x="19" y="53" width="24" height="24" rx="6"/>
+  </g>
+  <path fill="#FFD76D" d="M65 47Q67 63 83 65Q67 67 65 83Q63 67 47 65Q63 63 65 47Z"/>
+</svg>

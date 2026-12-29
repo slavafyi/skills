@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "common",
-  "version": "0.5.1",
-  "description": "Common utility skills",
+  "version": "0.5.2",
+  "description": "Utilities for coding agents",
   "author": {
     "name": "Slava M.",
     "email": "hi@slava.fyi"
@@ -11,7 +11,19 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Common"
+        "displayName": "Common",
+        "shortDescription": "Utilities for coding agents",
+        "longDescription": "Inspect pages in Helium, draft text in your voice, and work with a separate GitHub identity.",
+        "developerName": "Slava M.",
+        "category": "Productivity",
+        "capabilities": [
+          "Inspect pages in Helium",
+          "Draft text in your voice",
+          "Sign commits as Rōnin",
+          "Open pull requests as Rōnin"
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
       }
     }
   }
